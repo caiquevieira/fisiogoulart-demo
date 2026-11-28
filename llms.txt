@@ -1,0 +1,26 @@
+# Clínica FisioGoulart
+
+> Fisioterapia e Pilates clínico em Av. Yara, 517 - Vila Yara, Osasco - SP, 06028-110, desde 2011. Sessão de fisioterapia de 1 hora, individual; Pilates clínico em turmas pequenas, conduzido por fisioterapeutas. Atendimento pelo WhatsApp (11) 99443-3733.
+
+## Dados do negócio
+
+- Endereço: Av. Yara, 517 - Vila Yara, Osasco - SP, 06028-110
+- Horário: Seg a sex, 7h às 20h
+- WhatsApp: (11) 99443-3733 (https://wa.me/5511994433733)
+- Instagram: https://www.instagram.com/fisiogoulart/
+- Estacionamento no local
+
+## Serviços
+
+- Fisioterapia ortopédica (dor na coluna, hérnia de disco, joelho, ombro, tendinite e artrose)
+- Pré e pós-operatório
+- Fisioterapia neurológica
+- Fisioterapia pélvica
+- RPG
+- Disfunções da ATM e reabilitação ortognática
+- Pilates clínico
+
+## Páginas
+
+- [Página inicial](https://{{DOMINIO}}/)
+- [Política de Privacidade](https://{{DOMINIO}}/politica-de-privacidade.html)
